@@ -78,7 +78,7 @@ nav a {
 }
 
 nav a:hover{
-    color: rgb(62, 107, 49);
+    color: rgb(131, 152, 183);
 }
 
 .header-right{
@@ -99,4 +99,40 @@ nav a:hover{
     font-family: monospace;
    
 }
+.page{
+    color:#ff0000;
+}
+.kpi-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+.kpi-card{
+    background-color: aquamarine;
+    border:1px solid pink;
+    border-radius: 12px;
+    padding:22px;
+    transition: 0.5;
+}
+.kpi-card:hover{
+    border-color: blue;
+    transform: translateY(-3px);
+}
 
+.kpi-card span{
+    color:rgb(219, 20, 6);
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.kpi-card h1{
+    color:yellow;
+    font-size:29px;
+    margin:14px 0 8px
+}
+.kpi-card p{
+    color:black;
+    font-size:12px;
+
+}
