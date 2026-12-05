@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Campus Dashboard</title>
+
+<style>
+
+/* CSS VARIABLES */
+:root {
+    --bg: white;
+    --card: #f1f5f9;
+    --text: black;
+    --primary: blue;
+}
+
+[data-theme="dark"] {
+    --bg: #222;
+    --card: #444;
+    --text: white;
+    --primary: skyblue;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial;
+    transition: 0.3s;
+    margin: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+nav a {
+    margin: 10px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    container-type: inline-size;
+}
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 10px;
+    animation: show 1s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card:has(.important) {
+    border: 2px solid var(--primary);
+}
+
+@container (max-width: 450px) {
+    .card {
+        text-align: center;
+    }
+}
+
+@keyframes show {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none;
+        transition: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>KLU Smart Campus</h2>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Events</a>
+        <a href="#">Clubs</a>
+        <a href="#">Services</a>
+    </nav>
+
+    <button onclick="changeTheme()">Dark / Light</button>
+</header>
+
+<h1>Smart Campus Dashboard</h1>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h2>📅 Campus Events</h2>
+        <p>Upcoming college events.</p>
+        <p class="important">Tech Fest 2026</p>
+    </div>
+
+    <div class="card">
+        <h2>👥 Student Clubs</h2>
+        <p>Join coding and cultural clubs.</p>
+    </div>
+
+    <div class="card">
+        <h2>📢 Announcements</h2>
+        <p>Latest college updates.</p>
+        <a href="https://lms.kluniversity.in/mod/forum/view.php?id=143720">
+            View Updates
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>🏫 Campus Services</h2>
+        <p>Library, hostel and transport.</p>
+    </div>
+
+</div>
+
+<script>
+function changeTheme() {
+    let b = document.body;
+
+    if (b.getAttribute("data-theme") == "dark")
+        b.setAttribute("data-theme", "light");
+    else
+        b.setAttribute("data-theme", "dark");
+}
+</script>
+
+</body>
+</html>

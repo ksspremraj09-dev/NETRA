@@ -121,13 +121,13 @@ nav a:hover{
 }
 
 .kpi-card span{
-    color:rgb(219, 20, 6);
+    color:rgb(0, 123, 255);
     font-size: 30px;
     font-weight: bold;
     letter-spacing: 1px;
 }
 .kpi-card h1{
-    color:yellow;
+    color:rgb(89, 89, 3);
     font-size:29px;
     margin:14px 0 8px
 }
